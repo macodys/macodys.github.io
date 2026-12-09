@@ -1,2 +1,3 @@
-# macodys.github.io
-Official Slenderman's Forest developer website
+# OdysBros
+
+Official developer website for Slenderman's Forest.
