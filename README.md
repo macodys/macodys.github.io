@@ -1,2 +1,2 @@
 # macodys.github.io
-Official Lucky Knight Games developer website
+Official Slenderman's Forest developer website
